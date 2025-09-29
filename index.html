@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardianScreen - Digital Wellness Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>GuardianScreen</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#" class="active">Parent Dashboard</a>
+                    <a href="#">Child View</a>
+                    <a href="#">Settings</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="hero">
+            <h1>Take Control of Your Child's Digital Well-being</h1>
+            <p>Monitor screen time, block distracting apps, and encourage healthy activities with our comprehensive digital wellness platform.</p>
+            <div style="display: flex; gap: 15px; margin-top: 20px;">
+                <button class="btn btn-primary" id="addChildBtn">
+                    <i class="fas fa-plus"></i> Add Child Profile
+                </button>
+                <button class="btn btn-outline">
+                    <i class="fas fa-cog"></i> Settings
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <div class="sidebar">
+                <div class="profile">
+                    <div class="profile-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Sarah Johnson</h3>
+                        <p>Parent Account</p>
+                    </div>
+                </div>
+                <ul class="menu">
+                    <li><a href="#" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-user-friends"></i> Child Profiles</a></li>
+                    <li><a href="#"><i class="fas fa-mobile-alt"></i> Screen Time</a></li>
+                    <li><a href="#"><i class="fas fa-ban"></i> App Restrictions</a></li>
+                    <li><a href="#"><i class="fas fa-bed"></i> Sleep Schedule</a></li>
+                    <li><a href="#"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+                    <li><a href="#"><i class="fas fa-gamepad"></i> Activities</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="main-content">
+                <div class="card screen-time">
+                    <div class="card-header">
+                        <h2 class="card-title">Screen Time Overview</h2>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-edit"></i> Set Limits
+                        </button>
+                    </div>
+                    <div class="time-display">
+                        <div class="time-box">
+                            <p>Today's Usage</p>
+                            <h3>3h 42m</h3>
+                        </div>
+                        <div class="time-box">
+                            <p>Daily Limit</p>
+                            <h3>2h 30m</h3>
+                        </div>
+                        <div class="time-box">
+                            <p>Overuse</p>
+                            <h3 style="color: var(--danger);">1h 12m</h3>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <p>Screen time is 45% over the daily limit. Consider adjusting limits or setting app-specific restrictions.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">App Restrictions</h2>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-plus"></i> Add App
+                        </button>
+                    </div>
+                    <div class="app-list">
+                        <div class="app-item">
+                            <div class="app-icon" style="background-color: #4267B2;">
+                                <i class="fab fa-facebook-f"></i>
+                            </div>
+                            <span class="app-name">Facebook</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="app-item">
+                            <div class="app-icon" style="background-color: #E1306C;">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <span class="app-name">Instagram</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="app-item">
+                            <div class="app-icon" style="background-color: #1DA1F2;">
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                            <span class="app-name">Twitter</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="app-item">
+                            <div class="app-icon" style="background-color: #FF0000;">
+                                <i class="fab fa-youtube"></i>
+                            </div>
+                            <span class="app-name">YouTube</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="app-item">
+                            <div class="app-icon" style="background-color: #7289DA;">
+                                <i class="fab fa-discord"></i>
+                            </div>
+                            <span class="app-name">Discord</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="app-item">
+                            <div class="app-icon" style="background-color: #25D366;">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <span class="app-name">WhatsApp</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Healthy Activity Suggestions</h2>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-sync"></i> Refresh
+                        </button>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon" style="background-color: var(--success);">
+                                <i class="fas fa-walking"></i>
+                            </div>
+                            <div class="activity-info">
+                                <div class="activity-title">Outdoor Walk</div>
+                                <div class="activity-desc">Take a 30-minute walk in the park</div>
+                            </div>
+                            <div class="points">+50 pts</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon" style="background-color: var(--accent);">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="activity-info">
+                                <div class="activity-title">Read a Book</div>
+                                <div class="activity-desc">Read for at least 20 minutes</div>
+                            </div>
+                            <div class="points">+40 pts</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon" style="background-color: var(--warning);">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <div class="activity-info">
+                                <div class="activity-title">Puzzle Challenge</div>
+                                <div class="activity-desc">Complete a 100-piece puzzle</div>
+                            </div>
+                            <div class="points">+60 pts</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon" style="background-color: var(--primary);">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                            <div class="activity-info">
+                                <div class="activity-title">Exercise Time</div>
+                                <div class="activity-desc">15 minutes of physical activity</div>
+                            </div>
+                            <div class="points">+45 pts</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Sleep Time Lock</h2>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-edit"></i> Edit
+                        </button>
+                    </div>
+                    <div class="sleep-schedule">
+                        <p>Device will be locked during these hours to ensure proper sleep.</p>
+                        <div class="time-input">
+                            <label>From:</label>
+                            <input type="time" value="22:00">
+                        </div>
+                        <div class="time-input">
+                            <label>To:</label>
+                            <input type="time" value="07:00">
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px; margin-top: 10px;">
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                            <span>Enable Sleep Lock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Weekly Analytics</h2>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-download"></i> Export
+                        </button>
+                    </div>
+                    <div class="analytics-grid">
+                        <div class="analytics-item">
+                            <i class="fas fa-mobile-alt" style="color: var(--primary); font-size: 1.5rem;"></i>
+                            <div class="analytics-value">26.3h</div>
+                            <div class="analytics-label">Total Screen Time</div>
+                        </div>
+                        <div class="analytics-item">
+                            <i class="fas fa-gamepad" style="color: var(--warning); font-size: 1.5rem;"></i>
+                            <div class="analytics-value">12.1h</div>
+                            <div class="analytics-label">Gaming Time</div>
+                        </div>
+                        <div class="analytics-item">
+                            <i class="fas fa-ban" style="color: var(--danger); font-size: 1.5rem;"></i>
+                            <div class="analytics-value">47</div>
+                            <div class="analytics-label">Apps Blocked</div>
+                        </div>
+                        <div class="analytics-item">
+                            <i class="fas fa-trophy" style="color: var(--success); font-size: 1.5rem;"></i>
+                            <div class="analytics-value">320</div>
+                            <div class="analytics-label">Activity Points</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Child Modal -->
+    <div class="modal" id="addChildModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add Child Profile</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="tabs">
+                <div class="tab active" data-tab="basic">Basic Info</div>
+                <div class="tab" data-tab="limits">Screen Limits</div>
+                <div class="tab" data-tab="apps">App Restrictions</div>
+            </div>
+            <form id="addChildForm">
+                <div class="tab-content active" id="basic-tab">
+                    <div class="form-group">
+                        <label for="childName">Child's Name</label>
+                        <input type="text" id="childName" placeholder="Enter child's name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="childAge">Age</label>
+                        <input type="number" id="childAge" placeholder="Enter age" min="3" max="18" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="childAvatar">Select Avatar</label>
+                        <select id="childAvatar">
+                            <option value="boy1">Boy Avatar 1</option>
+                            <option value="girl1">Girl Avatar 1</option>
+                            <option value="boy2">Boy Avatar 2</option>
+                            <option value="girl2">Girl Avatar 2</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="tab-content" id="limits-tab">
+                    <div class="form-group">
+                        <label for="dailyLimit">Daily Screen Time Limit</label>
+                        <input type="text" id="dailyLimit" placeholder="e.g., 2 hours" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bedtime">Bedtime Lock</label>
+                        <input type="time" id="bedtime" value="21:00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="waketime">Wake Time Unlock</label>
+                        <input type="time" id="waketime" value="07:00" required>
+                    </div>
+                </div>
+                <div class="tab-content" id="apps-tab">
+                    <div class="form-group">
+                        <label>Select Apps to Block Initially</label>
+                        <div style="margin-top: 10px;">
+                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                                <input type="checkbox" id="socialMedia">
+                                <label for="socialMedia">All Social Media Apps</label>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                                <input type="checkbox" id="games">
+                                <label for="games">All Games</label>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                                <input type="checkbox" id="videoApps">
+                                <label for="videoApps">Video Streaming Apps</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+                    <button type="button" class="btn btn-outline" id="prevTab">Previous</button>
+                    <button type="button" class="btn btn-primary" id="nextTab">Next</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>GuardianScreen &copy; 2023 - Digital Wellness Platform for Families</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Helping parents manage children's screen time and promote healthy digital habits</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
